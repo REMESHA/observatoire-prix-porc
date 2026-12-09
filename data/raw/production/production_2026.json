@@ -2,6 +2,14 @@
   "memberStateCode" : "AT",
   "memberStateName" : "Austria",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 39.47,
+  "heads" : 402.25,
+  "kgPerHead" : 98.12
+}, {
+  "memberStateCode" : "AT",
+  "memberStateName" : "Austria",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 36.19,
   "heads" : 371.49,
@@ -138,9 +146,17 @@
   "memberStateCode" : "BG",
   "memberStateName" : "Bulgaria",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 7.55,
+  "heads" : 106.63,
+  "kgPerHead" : 70.81
+}, {
+  "memberStateCode" : "BG",
+  "memberStateName" : "Bulgaria",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 8.11,
-  "heads" : 114.55,
+  "heads" : 114.54,
   "kgPerHead" : 70.8
 }, {
   "memberStateCode" : "BG",
@@ -155,17 +171,17 @@
   "memberStateName" : "Bulgaria",
   "year" : 2026,
   "month" : "June",
-  "tonnes" : 8.06,
-  "heads" : 110.75,
-  "kgPerHead" : 72.78
+  "tonnes" : 8.08,
+  "heads" : 111.1,
+  "kgPerHead" : 72.73
 }, {
   "memberStateCode" : "BG",
   "memberStateName" : "Bulgaria",
   "year" : 2026,
   "month" : "May",
-  "tonnes" : 8.47,
-  "heads" : 113.84,
-  "kgPerHead" : 74.4
+  "tonnes" : 8.45,
+  "heads" : 113.66,
+  "kgPerHead" : 74.34
 }, {
   "memberStateCode" : "BG",
   "memberStateName" : "Bulgaria",
@@ -198,6 +214,14 @@
   "tonnes" : 7.64,
   "heads" : 109.17,
   "kgPerHead" : 69.98
+}, {
+  "memberStateCode" : "CY",
+  "memberStateName" : "Cyprus",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 3.15,
+  "heads" : 43.52,
+  "kgPerHead" : 72.38
 }, {
   "memberStateCode" : "CY",
   "memberStateName" : "Cyprus",
@@ -266,6 +290,14 @@
   "memberStateCode" : "CZ",
   "memberStateName" : "Czechia",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 18.24,
+  "heads" : 194.42,
+  "kgPerHead" : 93.82
+}, {
+  "memberStateCode" : "CZ",
+  "memberStateName" : "Czechia",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 17.46,
   "heads" : 187.63,
@@ -326,6 +358,14 @@
   "tonnes" : 18.69,
   "heads" : 194.16,
   "kgPerHead" : 96.26
+}, {
+  "memberStateCode" : "DE",
+  "memberStateName" : "Germany",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 374.63,
+  "heads" : 3885.49,
+  "kgPerHead" : 96.42
 }, {
   "memberStateCode" : "DE",
   "memberStateName" : "Germany",
@@ -394,10 +434,18 @@
   "memberStateCode" : "DK",
   "memberStateName" : "Denmark",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 130.55,
+  "heads" : 1403.58,
+  "kgPerHead" : 93.01
+}, {
+  "memberStateCode" : "DK",
+  "memberStateName" : "Denmark",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 120.51,
-  "heads" : 1277.3,
-  "kgPerHead" : 94.35
+  "heads" : 1281.77,
+  "kgPerHead" : 94.02
 }, {
   "memberStateCode" : "DK",
   "memberStateName" : "Denmark",
@@ -454,6 +502,14 @@
   "tonnes" : 134.58,
   "heads" : 1392.41,
   "kgPerHead" : 96.65
+}, {
+  "memberStateCode" : "EE",
+  "memberStateName" : "Estonia",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 3.15,
+  "heads" : 38.23,
+  "kgPerHead" : 82.4
 }, {
   "memberStateCode" : "EE",
   "memberStateName" : "Estonia",
@@ -522,6 +578,14 @@
   "memberStateCode" : "EL",
   "memberStateName" : "Greece",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 5.31,
+  "heads" : 87.94,
+  "kgPerHead" : 60.38
+}, {
+  "memberStateCode" : "EL",
+  "memberStateName" : "Greece",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 5.98,
   "heads" : 87.82,
@@ -586,10 +650,18 @@
   "memberStateCode" : "ES",
   "memberStateName" : "Spain",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 411.7,
+  "heads" : 4701.13,
+  "kgPerHead" : 87.57
+}, {
+  "memberStateCode" : "ES",
+  "memberStateName" : "Spain",
+  "year" : 2026,
   "month" : "August",
-  "tonnes" : 356.2,
-  "heads" : 4153.82,
-  "kgPerHead" : 85.75
+  "tonnes" : 356.12,
+  "heads" : 4152.32,
+  "kgPerHead" : 85.76
 }, {
   "memberStateCode" : "ES",
   "memberStateName" : "Spain",
@@ -646,6 +718,14 @@
   "tonnes" : 501.55,
   "heads" : 4987.06,
   "kgPerHead" : 100.57
+}, {
+  "memberStateCode" : "FI",
+  "memberStateName" : "Finland",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 13.91,
+  "heads" : 151.19,
+  "kgPerHead" : 92.0
 }, {
   "memberStateCode" : "FI",
   "memberStateName" : "Finland",
@@ -714,10 +794,18 @@
   "memberStateCode" : "FR",
   "memberStateName" : "France",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 172.03,
+  "heads" : 1832.09,
+  "kgPerHead" : 93.9
+}, {
+  "memberStateCode" : "FR",
+  "memberStateName" : "France",
+  "year" : 2026,
   "month" : "August",
-  "tonnes" : 154.04,
-  "heads" : 1656.49,
-  "kgPerHead" : 92.99
+  "tonnes" : 155.46,
+  "heads" : 1662.87,
+  "kgPerHead" : 93.49
 }, {
   "memberStateCode" : "FR",
   "memberStateName" : "France",
@@ -774,6 +862,14 @@
   "tonnes" : 185.02,
   "heads" : 1887.96,
   "kgPerHead" : 98.0
+}, {
+  "memberStateCode" : "HR",
+  "memberStateName" : "Croatia",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 7.83,
+  "heads" : 101.0,
+  "kgPerHead" : 77.52
 }, {
   "memberStateCode" : "HR",
   "memberStateName" : "Croatia",
@@ -842,6 +938,14 @@
   "memberStateCode" : "HU",
   "memberStateName" : "Hungary",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 40.03,
+  "heads" : 428.65,
+  "kgPerHead" : 93.39
+}, {
+  "memberStateCode" : "HU",
+  "memberStateName" : "Hungary",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 35.01,
   "heads" : 380.09,
@@ -906,25 +1010,33 @@
   "memberStateCode" : "IE",
   "memberStateName" : "Ireland",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 28.62,
+  "heads" : 315.64,
+  "kgPerHead" : 90.67
+}, {
+  "memberStateCode" : "IE",
+  "memberStateName" : "Ireland",
+  "year" : 2026,
   "month" : "August",
-  "tonnes" : 26.04,
-  "heads" : 285.93,
-  "kgPerHead" : 91.07
+  "tonnes" : 25.85,
+  "heads" : 286.06,
+  "kgPerHead" : 90.37
 }, {
   "memberStateCode" : "IE",
   "memberStateName" : "Ireland",
   "year" : 2026,
   "month" : "July",
-  "tonnes" : 27.76,
-  "heads" : 304.74,
-  "kgPerHead" : 91.09
+  "tonnes" : 27.54,
+  "heads" : 304.89,
+  "kgPerHead" : 90.33
 }, {
   "memberStateCode" : "IE",
   "memberStateName" : "Ireland",
   "year" : 2026,
   "month" : "June",
   "tonnes" : 26.06,
-  "heads" : 284.56,
+  "heads" : 284.57,
   "kgPerHead" : 91.58
 }, {
   "memberStateCode" : "IE",
@@ -966,6 +1078,14 @@
   "tonnes" : 28.8,
   "heads" : 301.06,
   "kgPerHead" : 95.66
+}, {
+  "memberStateCode" : "IT",
+  "memberStateName" : "Italy",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 102.54,
+  "heads" : 798.45,
+  "kgPerHead" : 128.42
 }, {
   "memberStateCode" : "IT",
   "memberStateName" : "Italy",
@@ -1030,6 +1150,14 @@
   "tonnes" : 113.73,
   "heads" : 862.54,
   "kgPerHead" : 131.85
+}, {
+  "memberStateCode" : "LT",
+  "memberStateName" : "Lithuania",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 7.1,
+  "heads" : 82.59,
+  "kgPerHead" : 85.97
 }, {
   "memberStateCode" : "LT",
   "memberStateName" : "Lithuania",
@@ -1170,6 +1298,14 @@
   "memberStateCode" : "LV",
   "memberStateName" : "Latvia",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 3.13,
+  "heads" : 35.84,
+  "kgPerHead" : 87.33
+}, {
+  "memberStateCode" : "LV",
+  "memberStateName" : "Latvia",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 2.76,
   "heads" : 32.64,
@@ -1230,6 +1366,14 @@
   "tonnes" : 2.37,
   "heads" : 28.06,
   "kgPerHead" : 84.46
+}, {
+  "memberStateCode" : "MT",
+  "memberStateName" : "Malta",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 0.29,
+  "heads" : 3.43,
+  "kgPerHead" : 84.55
 }, {
   "memberStateCode" : "MT",
   "memberStateName" : "Malta",
@@ -1298,25 +1442,33 @@
   "memberStateCode" : "NL",
   "memberStateName" : "Netherlands",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 124.67,
+  "heads" : 1276.06,
+  "kgPerHead" : 97.7
+}, {
+  "memberStateCode" : "NL",
+  "memberStateName" : "Netherlands",
+  "year" : 2026,
   "month" : "August",
-  "tonnes" : 99.74,
-  "heads" : 1028.22,
+  "tonnes" : 99.78,
+  "heads" : 1028.71,
   "kgPerHead" : 97.0
 }, {
   "memberStateCode" : "NL",
   "memberStateName" : "Netherlands",
   "year" : 2026,
   "month" : "July",
-  "tonnes" : 105.78,
-  "heads" : 1102.99,
+  "tonnes" : 105.83,
+  "heads" : 1103.52,
   "kgPerHead" : 95.9
 }, {
   "memberStateCode" : "NL",
   "memberStateName" : "Netherlands",
   "year" : 2026,
   "month" : "June",
-  "tonnes" : 109.49,
-  "heads" : 1120.67,
+  "tonnes" : 109.51,
+  "heads" : 1120.86,
   "kgPerHead" : 97.7
 }, {
   "memberStateCode" : "NL",
@@ -1358,6 +1510,14 @@
   "tonnes" : 125.79,
   "heads" : 1232.06,
   "kgPerHead" : 102.1
+}, {
+  "memberStateCode" : "PL",
+  "memberStateName" : "Poland",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 174.85,
+  "heads" : 1837.26,
+  "kgPerHead" : 95.17
 }, {
   "memberStateCode" : "PL",
   "memberStateName" : "Poland",
@@ -1426,6 +1586,14 @@
   "memberStateCode" : "PT",
   "memberStateName" : "Portugal",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 33.42,
+  "heads" : 487.25,
+  "kgPerHead" : 68.59
+}, {
+  "memberStateCode" : "PT",
+  "memberStateName" : "Portugal",
+  "year" : 2026,
   "month" : "August",
   "tonnes" : 30.15,
   "heads" : 485.45,
@@ -1486,6 +1654,14 @@
   "tonnes" : 32.2,
   "heads" : 421.24,
   "kgPerHead" : 76.44
+}, {
+  "memberStateCode" : "RO",
+  "memberStateName" : "Romania",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 25.82,
+  "heads" : 300.81,
+  "kgPerHead" : 85.83
 }, {
   "memberStateCode" : "RO",
   "memberStateName" : "Romania",
@@ -1554,10 +1730,18 @@
   "memberStateCode" : "SE",
   "memberStateName" : "Sweden",
   "year" : 2026,
+  "month" : "September",
+  "tonnes" : 22.07,
+  "heads" : 229.93,
+  "kgPerHead" : 95.99
+}, {
+  "memberStateCode" : "SE",
+  "memberStateName" : "Sweden",
+  "year" : 2026,
   "month" : "August",
-  "tonnes" : 20.28,
-  "heads" : 214.7,
-  "kgPerHead" : 94.46
+  "tonnes" : 19.94,
+  "heads" : 208.81,
+  "kgPerHead" : 95.49
 }, {
   "memberStateCode" : "SE",
   "memberStateName" : "Sweden",
@@ -1572,7 +1756,7 @@
   "year" : 2026,
   "month" : "June",
   "tonnes" : 21.85,
-  "heads" : 225.98,
+  "heads" : 225.99,
   "kgPerHead" : 96.69
 }, {
   "memberStateCode" : "SE",
@@ -1614,6 +1798,14 @@
   "tonnes" : 22.05,
   "heads" : 220.28,
   "kgPerHead" : 100.1
+}, {
+  "memberStateCode" : "SI",
+  "memberStateName" : "Slovenia",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 1.54,
+  "heads" : 17.7,
+  "kgPerHead" : 87.01
 }, {
   "memberStateCode" : "SI",
   "memberStateName" : "Slovenia",
@@ -1678,6 +1870,14 @@
   "tonnes" : 1.75,
   "heads" : 18.87,
   "kgPerHead" : 92.74
+}, {
+  "memberStateCode" : "SK",
+  "memberStateName" : "Slovakia",
+  "year" : 2026,
+  "month" : "September",
+  "tonnes" : 2.93,
+  "heads" : 31.69,
+  "kgPerHead" : 92.46
 }, {
   "memberStateCode" : "SK",
   "memberStateName" : "Slovakia",
