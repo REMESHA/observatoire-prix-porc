@@ -1587,9 +1587,9 @@
   "memberStateName" : "Portugal",
   "year" : 2026,
   "month" : "September",
-  "tonnes" : 33.42,
-  "heads" : 487.25,
-  "kgPerHead" : 68.59
+  "tonnes" : 31.26,
+  "heads" : 485.59,
+  "kgPerHead" : 64.38
 }, {
   "memberStateCode" : "PT",
   "memberStateName" : "Portugal",
