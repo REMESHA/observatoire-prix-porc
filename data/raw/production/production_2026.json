@@ -394,6 +394,14 @@
   "memberStateCode" : "DE",
   "memberStateName" : "Germany",
   "year" : 2026,
+  "month" : "October",
+  "tonnes" : 373.73,
+  "heads" : 3857.64,
+  "kgPerHead" : 96.88
+}, {
+  "memberStateCode" : "DE",
+  "memberStateName" : "Germany",
+  "year" : 2026,
   "month" : "September",
   "tonnes" : 374.63,
   "heads" : 3885.49,
@@ -690,10 +698,18 @@
   "memberStateCode" : "ES",
   "memberStateName" : "Spain",
   "year" : 2026,
+  "month" : "October",
+  "tonnes" : 441.69,
+  "heads" : 4864.19,
+  "kgPerHead" : 90.8
+}, {
+  "memberStateCode" : "ES",
+  "memberStateName" : "Spain",
+  "year" : 2026,
   "month" : "September",
-  "tonnes" : 411.7,
-  "heads" : 4701.13,
-  "kgPerHead" : 87.57
+  "tonnes" : 411.81,
+  "heads" : 4702.27,
+  "kgPerHead" : 87.58
 }, {
   "memberStateCode" : "ES",
   "memberStateName" : "Spain",
@@ -758,6 +774,14 @@
   "tonnes" : 501.55,
   "heads" : 4987.06,
   "kgPerHead" : 100.57
+}, {
+  "memberStateCode" : "FI",
+  "memberStateName" : "Finland",
+  "year" : 2026,
+  "month" : "October",
+  "tonnes" : 13.42,
+  "heads" : 145.42,
+  "kgPerHead" : 92.28
 }, {
   "memberStateCode" : "FI",
   "memberStateName" : "Finland",
@@ -1530,9 +1554,17 @@
   "memberStateCode" : "NL",
   "memberStateName" : "Netherlands",
   "year" : 2026,
+  "month" : "October",
+  "tonnes" : 114.92,
+  "heads" : 1166.71,
+  "kgPerHead" : 98.5
+}, {
+  "memberStateCode" : "NL",
+  "memberStateName" : "Netherlands",
+  "year" : 2026,
   "month" : "September",
-  "tonnes" : 124.67,
-  "heads" : 1276.06,
+  "tonnes" : 124.69,
+  "heads" : 1276.25,
   "kgPerHead" : 97.7
 }, {
   "memberStateCode" : "NL",
@@ -1670,6 +1702,14 @@
   "tonnes" : 180.03,
   "heads" : 1796.33,
   "kgPerHead" : 100.22
+}, {
+  "memberStateCode" : "PT",
+  "memberStateName" : "Portugal",
+  "year" : 2026,
+  "month" : "October",
+  "tonnes" : 31.04,
+  "heads" : 481.55,
+  "kgPerHead" : 64.46
 }, {
   "memberStateCode" : "PT",
   "memberStateName" : "Portugal",
